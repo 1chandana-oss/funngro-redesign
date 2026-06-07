@@ -9,7 +9,7 @@ import FAQ from "../components/FAQ";
 import Features from "../components/Features";
 import FeaturedOn from "../components/FeaturedOn";
 import HowItWorks from "../components/HowItWorks";
-import { Helmet } from "react-helmet";
+// import { Helmet } from "react-helmet";
 function Teen() {
   return (
     <>
